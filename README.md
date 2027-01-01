@@ -19,7 +19,6 @@ Windows may say "Windows protected your PC" because the app isn't signed yet. Cl
 | --- | ---: | --- |
 | Aria 2.0 (default) | 4.4 GB | Coding, writing and PC tasks. Best with 6 GB or more of graphics memory. |
 | Aria 1.0 | 2.0 GB | Smaller and faster, for PCs with less memory. |
-| Aria 2.1 (experimental) | 81 MB | An add-on to Aria 2.0 with Perceptron's own tuning. It scores a little below Aria 2.0 in tests so far. |
 | Solara 1.5 and 1.2 | included | Perceptron's own small models. |
 
 ## Requirements
