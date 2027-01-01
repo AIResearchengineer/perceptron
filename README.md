@@ -1,0 +1,36 @@
+# Perceptron
+
+A private preview of Perceptron, an AI assistant that runs entirely on your own Windows PC. It helps with coding (Python, Lua and Luau), writing and tasks on your computer. Your chats stay on your PC.
+
+## Install
+
+1. Open **Releases** on the right of this page and pick the newest one.
+2. Download these files into the **same folder**:
+   - `Perceptron-Setup.exe`
+   - `Perceptron-Windows.zip`
+   - `aria-2.1-lora.gguf`, only if you want to try Aria 2.1
+3. Run `Perceptron-Setup.exe`, choose a folder and the models, and click **Install**.
+
+The installer checks every file, then downloads the model engine (about 37 MB) and the models you picked. Aria 2.0 is about 4.4 GB, so leave the window open until it finishes. It adds Start Menu and Desktop shortcuts.
+
+Windows may say "Windows protected your PC" because the app isn't signed yet. Click **More info**, then **Run anyway**.
+
+## Models
+
+| Model | Download | Notes |
+| --- | ---: | --- |
+| Aria 2.0 (default) | 4.4 GB | Coding, writing and PC tasks. Best with 6 GB or more of graphics memory. |
+| Aria 1.0 | 2.0 GB | Smaller and faster, for PCs with less memory. |
+| Aria 2.1 (experimental) | 81 MB | An add-on to Aria 2.0 with Perceptron's own tuning. It scores a little below Aria 2.0 in tests so far. |
+| Solara 1.5 and 1.2 | included | Perceptron's own small models. |
+
+## Requirements
+
+- 64-bit Windows 10 or 11
+- Microsoft Edge WebView2 Runtime (already part of Windows 11)
+- A graphics card with Vulkan support (AMD, NVIDIA or Intel). Without one, Aria runs on the processor, more slowly.
+- About 7 GB of free disk space for the app and Aria 2.0
+
+## Uninstall
+
+Open **Settings > Apps > Installed apps** and uninstall Perceptron. Your chats are kept, and it asks before deleting the models.
