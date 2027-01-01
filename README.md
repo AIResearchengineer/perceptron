@@ -4,14 +4,12 @@ A private preview of Perceptron, an AI assistant that runs entirely on your own 
 
 ## Install
 
-1. Open **Releases** on the right of this page and pick the newest one.
-2. Download these files into the **same folder**:
-   - `Perceptron-Setup.exe`
-   - `Perceptron-Windows.zip`
-   - `aria-2.1-lora.gguf`, only if you want to try Aria 2.1
-3. Run `Perceptron-Setup.exe`, choose a folder and the models, and click **Install**.
+1. Download **[Perceptron-Setup.exe](https://github.com/AIResearchengineer/perceptron/releases/latest/download/Perceptron-Setup.exe)** (under 1 MB).
+2. Run it, choose a folder and the models, and click **Install**.
 
-The installer checks every file, then downloads the model engine (about 37 MB) and the models you picked. Aria 2.0 is about 4.4 GB, so leave the window open until it finishes. It adds Start Menu and Desktop shortcuts.
+The installer downloads the app (about 350 MB), the model engine (about 37 MB) and the models you picked, and checks every file. Aria 2.0 is about 4.4 GB, so leave the window open until it finishes. It adds Start Menu and Desktop shortcuts.
+
+The other files in **Releases** are what the installer downloads. You don't need to download them yourself.
 
 Windows may say "Windows protected your PC" because the app isn't signed yet. Click **More info**, then **Run anyway**.
 
