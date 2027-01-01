@@ -2,7 +2,7 @@
 
 A private preview of Perceptron, an AI assistant that runs entirely on your own Windows PC. It helps with coding (Python, Lua and Luau), writing and tasks on your computer. Your chats stay on your PC.
 
-Aria can also use your mouse and keyboard when you ask her to, for example to send a Discord message. A blue frame shows around your screen while she works, and **Esc** takes control back at any time. She can read her answers out loud, and you can talk to her with the microphone. She uses the Windows voice unless you add your own ElevenLabs key for a more natural one; then the text she reads out is sent to ElevenLabs.
+Aria can also use your mouse and keyboard when you ask her to, for example to send a Discord message, or take control of your PC until you want it back. A blue frame shows around your screen while she works, and **Esc** takes control back at any time. In **voice mode** you just talk with her out loud, hands-free, and she answers out loud. She uses the Windows voice unless you add your own ElevenLabs key for a more natural one; then the text she reads out is sent to ElevenLabs.
 
 ## Install
 
